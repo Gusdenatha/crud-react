@@ -1,7 +1,3 @@
-/* ==============================
-   RESET
-============================== */
-
 * {
   box-sizing: border-box;
 }
@@ -13,9 +9,7 @@ body {
   color: #1e293b;
 }
 
-/* ==============================
-   APP
-============================== */
+/* App */
 
 .app {
   min-height: 100vh;
@@ -28,9 +22,7 @@ body {
   margin: auto;
 }
 
-/* ==============================
-   HEADER
-============================== */
+/* Header */
 
 .header {
   display: flex;
@@ -58,9 +50,7 @@ body {
   color: #64748b;
 }
 
-/* ==============================
-   TOTAL DATA
-============================== */
+/* Total data */
 
 .total-data {
   background: white;
@@ -84,9 +74,7 @@ body {
   color: #6366f1;
 }
 
-/* ==============================
-   CARD
-============================== */
+/* card */
 
 .form-card,
 .table-card {
@@ -106,9 +94,7 @@ body {
   color: #111827;
 }
 
-/* ==============================
-   FORM
-============================== */
+/* form */
 
 .form {
   display: flex;
@@ -130,9 +116,7 @@ body {
   box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
 }
 
-/* ==============================
-   BUTTON
-============================== */
+/* button */
 
 .btn {
   padding: 13px 22px;
@@ -166,9 +150,7 @@ body {
   color: #374151;
 }
 
-/* ==============================
-   TABLE HEADER
-============================== */
+/* table header */
 
 .table-header {
   display: flex;
@@ -185,9 +167,7 @@ body {
   font-weight: 600;
 }
 
-/* ==============================
-   TABLE
-============================== */
+/* table */
 
 .table-wrapper {
   overflow-x: auto;
@@ -224,9 +204,7 @@ tbody tr:hover {
   background: #f8faff;
 }
 
-/* ==============================
-   NAMA MAHASISWA
-============================== */
+/* nama mhs */
 
 .student-name {
   display: flex;
@@ -248,9 +226,7 @@ tbody tr:hover {
   font-weight: bold;
 }
 
-/* ==============================
-   ACTION
-============================== */
+/* action */
 
 .actions {
   display: flex;
@@ -287,9 +263,7 @@ tbody tr:hover {
   background: #fee2e2;
 }
 
-/* ==============================
-   EMPTY DATA
-============================== */
+/* empty data */
 
 .empty {
   text-align: center;
